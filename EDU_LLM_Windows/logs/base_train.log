@@ -1,0 +1,50 @@
+# Recorded at (Unix): 1796009895
+# EDU LLM archived training run
+Run started: 2026-11-30 12:32:08,463
+Distributed world size: 1
+GPU: NVIDIA GeForce RTX 3090 | Peak FLOPS (BF16): 7.10e+13
+Compute type: bfloat16 (CUDA SM 86)
+Vocab size: 32,768
+Model config:
+{
+  "sequence_len": 2048,
+  "vocab_size": 32768,
+  "n_layer": 10,
+  "n_head": 5,
+  "n_kv_head": 5,
+  "n_embd": 640,
+  "window_pattern": "SSSL"
+}
+Parameter counts:
+wte                     : 20,971,520
+value_embeds            : 104,857,600
+lm_head                 : 20,971,520
+transformer_matrices    : 49,152,300
+scalars                 : 46
+total                   : 195,952,986
+Estimated FLOPs per token: 4.954541e+08
+Auto-computed optimal batch size: 524,288 tokens
+Scaling weight decay from 0.280000 to 0.439626 for depth 10
+Scaling the LR for the AdamW parameters ∝1/√(640/768) = 1.095445
+Calculated number of iterations from target data:param ratio: 1,605
+Total number of training tokens: 841,482,240
+Tokens : Scaling params ratio: 12.00
+Total training FLOPs estimate: 4.169158e+17
+Tokens / micro-batch / rank: 16 x 2048 = 32,768
+Tokens / micro-batch: 32,768
+Total batch size 524,288 => gradient accumulation steps: 16
+Step 00000 | Validation bpb: 3.172016
+step 00000/01605 (0.00%) | loss: 10.396845 | lrm: 0.03 | dt: 69269.88ms | tok/sec: 7,568 | bf16_mfu: 5.28 | epoch: 1 pq: 0 rg: 1 | total time: 0.00m
+step 00001/01605 (0.06%) | loss: 10.385792 | lrm: 0.05 | dt: 8765.17ms | tok/sec: 59,814 | bf16_mfu: 41.74 | epoch: 1 pq: 0 rg: 2 | total time: 0.00m
+step 00002/01605 (0.12%) | loss: 10.365438 | lrm: 0.07 | dt: 8778.65ms | tok/sec: 59,723 | bf16_mfu: 41.68 | epoch: 1 pq: 0 rg: 3 | total time: 0.00m
+step 00003/01605 (0.19%) | loss: 10.333943 | lrm: 0.10 | dt: 8784.85ms | tok/sec: 59,680 | bf16_mfu: 41.65 | epoch: 1 pq: 0 rg: 4 | total time: 0.00m
+step 00004/01605 (0.25%) | loss: 10.290511 | lrm: 0.12 | dt: 8802.43ms | tok/sec: 59,561 | bf16_mfu: 41.56 | epoch: 1 pq: 0 rg: 5 | total time: 0.00m
+step 00005/01605 (0.31%) | loss: 10.214837 | lrm: 0.15 | dt: 8820.26ms | tok/sec: 59,441 | bf16_mfu: 41.48 | epoch: 1 pq: 0 rg: 6 | total time: 0.00m
+step 00006/01605 (0.37%) | loss: 10.099777 | lrm: 0.17 | dt: 8788.50ms | tok/sec: 59,656 | bf16_mfu: 41.63 | epoch: 1 pq: 0 rg: 7 | total time: 0.00m
+step 00007/01605 (0.44%) | loss: 9.901219 | lrm: 0.20 | dt: 8801.55ms | tok/sec: 59,567 | bf16_mfu: 41.57 | epoch: 1 pq: 0 rg: 8 | total time: 0.00m
+step 00008/01605 (0.50%) | loss: 9.608869 | lrm: 0.23 | dt: 8809.30ms | tok/sec: 59,515 | bf16_mfu: 41.53 | epoch: 1 pq: 0 rg: 9 | total time: 0.00m
+step 00009/01605 (0.56%) | loss: 9.389963 | lrm: 0.25 | dt: 8808.99ms | tok/sec: 59,517 | bf16_mfu: 41.53 | epoch: 1 pq: 0 rg: 11 | total time: 0.00m
+step 00010/01605 (0.62%) | loss: 9.128158 | lrm: 0.28 | dt: 8828.09ms | tok/sec: 59,388 | bf16_mfu: 41.44 | epoch: 1 pq: 0 rg: 12 | total time: 0.00m
+step 00011/01605 (0.69%) | loss: 8.865077 | lrm: 0.30 | dt: 8863.69ms | tok/sec: 59,150 | bf16_mfu: 41.28 | epoch: 1 pq: 0 rg: 13 | total time: 0.15m | eta: 235.5m
+step 00012/01605 (0.75%) | loss: 8.637427 | lrm: 0.33 | dt: 8849.92ms | tok/sec: 59,242 | bf16_mfu: 41.34 | epoch: 1 pq: 0 rg: 14 | total time: 0.30m | eta: 235.1m
+step 00013/01605 (0.81%) | loss: 8.411183 | lrm: 0.35 | dt: 8906.62ms | tok/sec: 58,864 | bf16_mfu: 41.08 | epoch: 1 pq: 0 rg: 15 | total time: 0.44m | eta: 235.4m

@@ -1,0 +1,4 @@
+{
+  "name": "Unigram demo (CPU)",
+  "executable": "UnigramAdapter.exe"
+}
